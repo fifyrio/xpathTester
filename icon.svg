@@ -1,0 +1,24 @@
+<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="128" height="128" rx="24" fill="#0a0e1a"/>
+  <rect x="4" y="4" width="120" height="120" rx="20" stroke="#06b6d4" stroke-width="2"/>
+  
+  <!-- Code brackets -->
+  <path d="M45 35L25 64L45 93" stroke="#06b6d4" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M83 35L103 64L83 93" stroke="#10b981" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <!-- Center slash -->
+  <line x1="58" y1="90" x2="70" y2="38" stroke="#3b82f6" stroke-width="6" stroke-linecap="round"/>
+  
+  <!-- Glow effect -->
+  <defs>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="4" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <circle cx="64" cy="64" r="50" fill="none" stroke="#06b6d4" stroke-width="1" opacity="0.3" filter="url(#glow)"/>
+</svg>
